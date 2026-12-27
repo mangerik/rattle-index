@@ -1,0 +1,17 @@
+id = "mangerik-mp4-rescue"
+name = "mp4-rescue"
+ecosystem = "rattle"
+kind = "app"
+category = "graphics-and-media"
+tags = ["mp4", "h264", "video-recovery", "cli"]
+repo = "https://github.com/mangerik/mp4-rescue"
+description = "Repairs truncated H.264 recordings by locating intact frames and rebuilding the container around them. Frame bounds and byte-exact copying are proved; audio and B-frames are not handled yet."
+platforms = ["linux"]
+
+[build]
+system = "bazel"
+module = "mp4_rescue"
+targets = ["//cli:mp4_rescue", "//scan:scan"]
+
+[native]
+foreign_shims = false
