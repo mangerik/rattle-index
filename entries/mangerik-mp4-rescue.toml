@@ -5,7 +5,7 @@ kind = "app"
 category = "graphics-and-media"
 tags = ["mp4", "h264", "video-recovery", "cli"]
 repo = "https://github.com/mangerik/mp4-rescue"
-description = "Repairs truncated H.264 recordings by locating intact frames and rebuilding the container around them. Frame bounds and byte-exact copying are proved, B-frames included; the rescued file has no audio yet."
+description = "Repairs truncated H.264 recordings, with their AAC sound, by locating intact frames and rebuilding the container around them. Proved: reported frames lie within the recording and are read out byte for byte."
 platforms = ["linux"]
 
 [build]
